@@ -10,7 +10,7 @@
 
 </div>
 
-## 👩‍💻 Sobre mí
+## 👩‍💻 Sobre mí Marcela
 
 ¡Hola, soy **Marcela**! Ingeniera de Software con **más de 5 años** desarrollando y administrando soluciones tecnológicas, con foco en **DevOps**, **DataOps** y **Cloud Computing**.
 
